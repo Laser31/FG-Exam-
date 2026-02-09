@@ -1,0 +1,43 @@
+<form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+  <label for="firstName">First Name</label>
+  <input id="firstName" formControlName="firstName">
+
+  <label for="lastName">Last Name</label>
+  <input id="lastName" formControlName="lastName">
+
+  <label for="username">Username</label>
+  <input id="username" formControlName="username">
+
+  <label for="email">Email</label>
+  <input id="email" type="email" formControlName="email">
+
+  <label for="password">Password</label>
+  <input id="password" type="password" formControlName="password">
+
+  <label for="age">Age</label>
+  <input id="age" type="number" formControlName="age">
+
+  <label for="dob">Date of Birth</label>
+  <input id="dob" type="date" formControlName="dob">
+
+  <label for="country">Country</label>
+  <select id="country" formControlName="country">
+    <option value="US">United States</option>
+    <option value="UK">United Kingdom</option>
+    <!-- Add more countries -->
+  </select>
+
+  <label for="gender">Gender</label>
+  <input type="radio" formControlName="gender" value="Male"> Male
+  <input type="radio" formControlName="gender" value="Female"> Female
+
+  <label for="accountType">Account Type</label>
+  <input type="radio" formControlName="accountType" value="Basic"> Basic
+  <input type="radio" formControlName="accountType" value="Premium"> Premium
+
+  <label for="terms">
+    <input type="checkbox" formControlName="terms"> I agree to the terms and conditions
+  </label>
+
+  <button type="submit" [disabled]="registerForm.invalid">Submit</button>
+</form>
